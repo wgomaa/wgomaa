@@ -16,11 +16,19 @@
 - لايف: https://wgomaa.github.io/eyadaty-clinic-app/
 - ٢٣ اختبار (Vitest)، وCI على GitHub Actions بيشغّل typecheck + tests + build قبل كل نشر.
 
+## مشروع تاني: لوحة مبيعات المتجر (React + TypeScript)
+
+داشبورد لصاحب محل ملابس: الإيراد والهامش والمرتجعات، رسم بياني لآخر ١٤ يوم ورسوم SVG مكتوبة بإيدي بدون مكتبة، جدول أوردرات بفلاتر وترقيم صفحات، والبيانات بتتفك بـzod قبل ما توصل للواجهة.
+
+- الكود: https://github.com/wgomaa/store-dashboard
+- لايف: https://wgomaa.github.io/store-dashboard/
+
 ## المشاريع
 
 | المشروع | إيه اللي بيعمله | الكود | لايف |
 | --- | --- | --- | --- |
 | **عيادتي** (React + TS) | نظام حجز مواعيد العيادات | [repo](https://github.com/wgomaa/eyadaty-clinic-app) | [demo](https://wgomaa.github.io/eyadaty-clinic-app/) |
+| **لوحة مبيعات** (React + TS) | داشبورد مبيعات متجر ملابس | [repo](https://github.com/wgomaa/store-dashboard) | [demo](https://wgomaa.github.io/store-dashboard/) |
 | **عيادتي** (نسخة HTML) | نفس النظام كصفحة واحدة | [repo](https://github.com/wgomaa/eyadaty-clinic-booking) | [demo](https://eyadaty-pro.surge.sh) |
 | **قصّة** | منصة حجز دور الحلاقة | [repo](https://github.com/wgomaa/qassa-salon-booking) | [demo](https://qassa-demo.surge.sh) |
 | **فورمة** | منصة حجز حصص الجيم | [repo](https://github.com/wgomaa/forma-gym-booking) | [demo](https://forma-demo.surge.sh) |
@@ -43,6 +51,15 @@ I build online booking systems for clinics, barbershops, gyms and restaurants: t
 
 I teach programming in Arabic on YouTube: [Wael Code](https://www.youtube.com/@Wael_Code)
 
+## Store dashboard (React + TypeScript)
+
+A sales dashboard for a clothing shop: revenue, margin, returns, a 14-day line chart and channel bars
+drawn as hand-written SVG, an orders table with filters and paging, and every payload parsed with zod
+before the UI sees it.
+
+- Source: https://github.com/wgomaa/store-dashboard
+- Live: https://wgomaa.github.io/store-dashboard/
+
 ## Featured: Eyadaty (React + TypeScript)
 
 A clinic booking system written from scratch in React 19 and TypeScript: specialties, doctors, branches, real slot availability generated from each doctor's shift, booking codes, and a daily clinic board.
@@ -56,6 +73,7 @@ A clinic booking system written from scratch in React 19 and TypeScript: special
 | Project | What it does | Code | Live demo |
 | --- | --- | --- | --- |
 | **Eyadaty** (React + TS) | Clinic appointment booking | [repo](https://github.com/wgomaa/eyadaty-clinic-app) | [demo](https://wgomaa.github.io/eyadaty-clinic-app/) |
+| **Store dashboard** (React + TS) | Sales dashboard for a clothing shop | [repo](https://github.com/wgomaa/store-dashboard) | [demo](https://wgomaa.github.io/store-dashboard/) |
 | **Eyadaty** (HTML) | The same system as a single page | [repo](https://github.com/wgomaa/eyadaty-clinic-booking) | [demo](https://eyadaty-pro.surge.sh) |
 | **Qassa** | Barbershop and salon booking | [repo](https://github.com/wgomaa/qassa-salon-booking) | [demo](https://qassa-demo.surge.sh) |
 | **Forma** | Gym session booking | [repo](https://github.com/wgomaa/forma-gym-booking) | [demo](https://forma-demo.surge.sh) |
